@@ -1,0 +1,29 @@
+1 . Diff between GIT & GitHub
+Git:
+Git works locally to track the changes in folders and Files. helps in organizing the
+code with the help of Branches.
+GitHub:
+A cloud platform that hosts the local repo online. so that anyone with the repo link
+can access the project and contribute change.
+
+2. git commit -m 
+This command will Commit the Changes locally.
+
+3. To upload code from your local computer to GitHub, you first stage the changes and then push them to the remote repository. The primary commands used via the Git command-line interface are: 
+git add
+git commit
+git push.
+
+4 . The purpose of the git pull command is to update your local repository with the latest changes from a remote repository.
+
+5 . A GitHub repository (or "repo") is the fundamental building block of GitHub, serving as a central storage location for a project's entire set of files, including every file's complete revision history.
+
+6 . Before pushing to GitHub, you must first initialize a local Git repository (git init) and commit your changes (git commit -m "..."). 
+
+7 . git status will show current status of your project files.
+
+8 . The git clone command is used to create a local copy of an existing Git repository, including its entire history, all files, and all branches. 
+
+9 . When multiple people work on the same project using Git, the essential command to run before starting work is git pull. 
+
+10 . The easiest way to pull and push changes in VS Code without typing commands is by using the integrated Source Control panel (also known as Git panel) and the status bar buttons. 
